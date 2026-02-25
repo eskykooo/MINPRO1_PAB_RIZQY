@@ -1,4 +1,4 @@
-# Aplikasi Manajemen Event Organizer Kampus
+# Aplikasi Manajemen Event Organizer Kampus - RIZQY/2409116039/A'2024
 
 ## Deskripsi Aplikasi
 
